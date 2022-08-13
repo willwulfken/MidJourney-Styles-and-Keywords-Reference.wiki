@@ -1,4 +1,3 @@
-<h2>❕ New Additions</h2>
 <h6><i>Updated: 8/12/22 (Commit 416)</i></h6>
 
 ---
