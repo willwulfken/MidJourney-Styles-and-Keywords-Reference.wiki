@@ -1,11 +1,11 @@
 <div align=center>
 
 <table>
-<tr align=center valign=middle>
+<!--<tr align=center valign=middle>
 <td width=400 height=75>
 <a href="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/New-Additions">❕ New Additions</a>
 </td>
-</tr>
+</tr>-->
 <tr align=center valign=middle>
 <td height=75>
 <a href="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/Submitting-Ideas-and-Pull-Requests">:octocat: Submitting Ideas and Pull Requests</a>
