@@ -4,6 +4,8 @@
 
 * **[:octocat: Submitting Ideas and Pull Requests](https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/Submitting-Ideas-and-Pull-Requests)**
 
+* **[❔ How-To Guide](https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/%E2%9D%94-How-To-Guide)**
+
 * **[📝 Observation and Research Notes](https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/%F0%9F%93%9D-Observation-and-Research-Notes)**
   * [🌱 seed and sameseed](https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/Observation-and-Research-Notes-%5B%F0%9F%8C%B1-seed-and-sameseed%5D)
   * [🔠 Text In Image Comparison](https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/Observation-and-Research-Notes-%5B%F0%9F%94%A0-Text-In-Image-Comparison%5D)
