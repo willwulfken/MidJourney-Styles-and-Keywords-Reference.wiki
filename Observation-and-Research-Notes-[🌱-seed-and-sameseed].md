@@ -80,8 +80,6 @@ I have noticed some interesting similarities between V2 and V3 seeds (note that 
 
 ---
 
-<br>
-
 <div align="center">
 
 ### The following seeds seem to have similarities in structure
