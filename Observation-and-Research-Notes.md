@@ -3,7 +3,7 @@
 <table>
 <tr align=center valign=middle>
 <td height=75>
-<a href="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/Observation-Notes-%5B%F0%9F%8C%B1-seed-and-sameseed%5D">🌱 seed and sameseed</a>
+<a href="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/Observation-and-Research-Notes-%5B%F0%9F%8C%B1-seed-and-sameseed%5D">🌱 seed and sameseed</a>
 </td>
 </tr>
 </table>
