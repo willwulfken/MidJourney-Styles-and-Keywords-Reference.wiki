@@ -13,7 +13,7 @@
 </tr>
 <tr align=center valign=middle>
 <td height=75>
-<a href="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/Observation-and-Research-Notes">📝 Observation and Research Notes</a>
+<a href="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/%F0%9F%93%9D-Observation-and-Research-Notes">📝 Observation and Research Notes</a>
 </td>
 </tr>
 </table>
