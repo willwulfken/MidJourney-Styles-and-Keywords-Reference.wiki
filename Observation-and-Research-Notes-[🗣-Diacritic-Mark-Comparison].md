@@ -1,5 +1,3 @@
-<br>
-
 I find it very interesting that diacritical marks changes how MidJourney generates images.
 
 ---
