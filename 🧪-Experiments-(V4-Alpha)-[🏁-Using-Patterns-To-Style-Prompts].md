@@ -1,6 +1,6 @@
 Note: No specific seed was used for this experiment. I let MidJourney decide on the seeds.
 
-The Prompt format used was: **<image> <style> --v 4**
+The Prompt format used was: **\<image\> \<style\> --v 4**
 
 ---
 
