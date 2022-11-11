@@ -2,6 +2,8 @@ Note: No specific seed was used for this experiment. I let MidJourney decide on 
 
 ---
 
+<div align=center>
+
 <table>
 <tr align=center valign=middle>
 <th>Image Used In Prompt</th>
@@ -116,3 +118,5 @@ Note: No specific seed was used for this experiment. I let MidJourney decide on 
 <td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Patterns/fragmented_color_swirl/Leaf.png?raw=true" width=192 /></td>
 </tr>
 </table>
+
+</div>
