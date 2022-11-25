@@ -137,48 +137,8 @@ The Prompt format used was: **\<image\> \<style\> --v 4**
 <td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_60s-Cinema.png?raw=true" width=192 /></td>
 </tr>
 <tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Blue-White-Warp.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Blue-White-Warp.png?raw=true" width=192 /></td>
-</tr>
-<tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Carres-Noirs.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Carres-Noirs.png?raw=true" width=192 /></td>
-</tr>
-<tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Crazy-Texture.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Crazy-Texture.png?raw=true" width=192 /></td>
-</tr>
-<tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Crystal-Trigs.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Crystal-Trigs.png?raw=true" width=192 /></td>
-</tr>
-<tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Freqy_Pattern.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Freqy_Pattern.png?raw=true" width=192 /></td>
-</tr>
-<tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Gradient-Smooth.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Gradient-Smooth.png?raw=true" width=192 /></td>
-</tr>
-<tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Periodic-Dots.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Periodic-Dots.png?raw=true" width=192 /></td>
-</tr>
-<tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Periodic-Dots-Color.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Periodic-Dots-Color.png?raw=true" width=192 /></td>
-</tr>
-<tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Pseudorandom-Noise.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Pseudorandom-Noise.png?raw=true" width=192 /></td>
-</tr>
-<tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Purple-Marble.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Purple-Marble.png?raw=true" width=192 /></td>
-</tr>
-<tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Smooth-Stained-Glass-Kaleidoscope.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Smooth-Stained-Glass-Kaleidoscope.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Wavy-Paint.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Wavy-Paint.png?raw=true" width=192 /></td>
 </tr>
 <tr align=center valign=middle>
 <td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Swan_Distortion.png?raw=true" width=192 /></td>
@@ -189,28 +149,68 @@ The Prompt format used was: **\<image\> \<style\> --v 4**
 <td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Tetris.png?raw=true" width=192 /></td>
 </tr>
 <tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Triangular-Pattern.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Triangular-Pattern.png?raw=true" width=192 /></td>
-</tr>
-<tr align=center valign=middle>
 <td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Waves.png?raw=true" width=192 /></td>
 <td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Waves.png?raw=true" width=192 /></td>
 </tr>
 <tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Wavy_Warp.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Wavy_Warp.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Purple-Marble.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Purple-Marble.png?raw=true" width=192 /></td>
 </tr>
 <tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Wavy-Paint.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Wavy-Paint.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Crystal-Trigs.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Crystal-Trigs.png?raw=true" width=192 /></td>
+</tr>
+<tr align=center valign=middle>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Triangular-Pattern.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Triangular-Pattern.png?raw=true" width=192 /></td>
+</tr>
+<tr align=center valign=middle>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Smooth-Stained-Glass-Kaleidoscope.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Smooth-Stained-Glass-Kaleidoscope.png?raw=true" width=192 /></td>
+</tr>
+<tr align=center valign=middle>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Periodic-Dots-Color.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Periodic-Dots-Color.png?raw=true" width=192 /></td>
+</tr>
+<tr align=center valign=middle>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Pseudorandom-Noise.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Pseudorandom-Noise.png?raw=true" width=192 /></td>
+</tr>
+<tr align=center valign=middle>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Freqy_Pattern.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Freqy_Pattern.png?raw=true" width=192 /></td>
+</tr>
+<tr align=center valign=middle>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Whirl_RGB_Strip.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Whirl_RGB_Strip.png?raw=true" width=192 /></td>
 </tr>
 <tr align=center valign=middle>
 <td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Whirl_RGB.png?raw=true" width=192 /></td>
 <td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Whirl_RGB.png?raw=true" width=192 /></td>
 </tr>
 <tr align=center valign=middle>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Whirl_RGB_Strip.png?raw=true" width=192 /></td>
-<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Whirl_RGB_Strip.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Wavy_Warp.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Wavy_Warp.png?raw=true" width=192 /></td>
+</tr>
+<tr align=center valign=middle>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Crazy-Texture.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Crazy-Texture.png?raw=true" width=192 /></td>
+</tr>
+<tr align=center valign=middle>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Periodic-Dots.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Periodic-Dots.png?raw=true" width=192 /></td>
+</tr>
+<tr align=center valign=middle>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Carres-Noirs.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Carres-Noirs.png?raw=true" width=192 /></td>
+</tr>
+<tr align=center valign=middle>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Blue-White-Warp.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Blue-White-Warp.png?raw=true" width=192 /></td>
+</tr>
+<tr align=center valign=middle>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Gradient-Smooth.png?raw=true" width=192 /></td>
+<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/Experiments/MJ_V4_Alpha/Styles_With_Pattern_Images/Generated_Images/Other/Mushroom_Gradient-Smooth.png?raw=true" width=192 /></td>
 </tr>
 </table>
 
