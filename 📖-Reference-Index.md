@@ -1,4 +1,4 @@
-* <a href="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Pages/Comparison_Pages/Version_Comparison/V1_V2_V3_V4.md">📇 Version Comparison</a> - Compares the same prompt across different versions
+* <a href="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Pages/Comparison_Pages/Version_Comparison/V1_V2_V3_V4.md">📇 Version Comparison</a> - Compares the same prompt across different versions of MidJourney
 
 <hr><!------------------------------------------------------------------------------------------>
 
