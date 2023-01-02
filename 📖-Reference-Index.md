@@ -1,3 +1,11 @@
+* <a href="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/%F0%9F%93%9D-Observation-and-Research-Notes">📝 Observation and Research Notes</a> - Analysis notes pertaining to MidJourney
+
+<br>
+
+* <a href="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/wiki/%F0%9F%A7%AA-Experiments">🧪 Experiments</a> - Miscellaneous experiments which I have conducted pertaining to MidJourney. This includes using symbols in prompts, using images to stylize prompts, and much more.
+
+<br>
+
 * <a href="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Pages/Comparison_Pages/Version_Comparison/V1_V2_V3_V4.md">📇 Version Comparison</a> - Compares the same prompt across different versions of MidJourney
 
 <hr><!------------------------------------------------------------------------------------------>
