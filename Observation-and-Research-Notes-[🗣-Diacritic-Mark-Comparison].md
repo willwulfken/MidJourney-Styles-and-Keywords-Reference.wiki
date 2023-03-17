@@ -19,11 +19,11 @@ I find it very interesting that diacritical marks changes how MidJourney generat
 		<th>Caūliflower</th>
 	</tr>
 	<tr align=center valign=middle>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Circumflex_e.png" width=196 /></td>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Circumflex_o.png" width=196 /></td>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Circumflex_u.png" width=196 /></td>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Macron_e.png" width=196 /></td>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Macron_u.png" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Circumflex_e.webp" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Circumflex_o.webp" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Circumflex_u.webp" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Macron_e.webp" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Macron_u.webp" width=196 /></td>
 	</tr>
 </table>
 
@@ -48,11 +48,11 @@ I find it very interesting that diacritical marks changes how MidJourney generat
 		<th>Cauliflowër</th>
 	</tr>
 	<tr align=center valign=middle>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Macron_a.png" width=196 /></td>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Acute_e.png" width=196 /></td>
-		<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Acute_o.png?raw=true" width=196 /></td>
-		<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/raw/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Grave_e.png?raw=true" width=196 /></td>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Umlaut_e.png" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Macron_a.webp" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Acute_e.webp" width=196 /></td>
+		<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/blob/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Acute_o.webp?raw=true" width=196 /></td>
+		<td><img src="https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/raw/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Grave_e.webp?raw=true" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Umlaut_e.webp" width=196 /></td>
 	</tr>
 </table>
 
@@ -74,8 +74,8 @@ I find it very interesting that diacritical marks changes how MidJourney generat
 		<th>Cãuliflower</th>
 	</tr>
 	<tr align=center valign=middle>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Macron_o.png" width=196 /></td>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Tilde_a.png" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Macron_o.webp" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Tilde_a.webp" width=196 /></td>
 	</tr>
 </table>
 
@@ -97,10 +97,10 @@ I find it very interesting that diacritical marks changes how MidJourney generat
 		<th>Cauliflowɜr</th>
 	</tr>
 	<tr align=center valign=middle>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Close_Mid_Central_Unrounded_e.png" width=196 /></td>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Close_Mid_Central_Rounded_o.png" width=196 /></td>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Near_Close_Near-Back_Rounded_o.png" width=196 /></td>
-		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Open_Mid_Central_Unrounded_e.png" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Close_Mid_Central_Unrounded_e.webp" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Close_Mid_Central_Rounded_o.webp" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Near_Close_Near-Back_Rounded_o.webp" width=196 /></td>
+		<td><img src="https://raw.githubusercontent.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/main/Images/MJ_V3/Comparison_Page_Images/Diacritic_Mark_Comparison/Open_Mid_Central_Unrounded_e.webp" width=196 /></td>
 	</tr>
 </table>
 
